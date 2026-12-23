@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "sign-attacks-vad: code for 'Physical Sign Attacks on Vision-Language Video Anomaly Detection: Attribution and Text-Blind Grounded Defences'"
+type: software
+license: MIT
+repository-code: "https://github.com/ummerfaroq/sign-attacks-vad"
+authors:
+  - family-names: Farooq
+    given-names: Ummer
+    affiliation: University of Science and Technology of China
+    orcid: "https://orcid.org/0009-0002-9670-862X"
+  - family-names: Chen
+    given-names: Huanhuan
+    affiliation: University of Science and Technology of China
+keywords:
+  - video anomaly detection
+  - vision-language models
+  - prompt injection
+  - physical adversarial attacks

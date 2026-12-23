@@ -1,0 +1,7 @@
+# Local analysis (scripts/cluster_bootstrap.py)
+numpy
+pandas
+scipy
+scikit-learn
+# Kaggle notebooks additionally install / use (GPU, Internet On):
+# torch, transformers, accelerate, bitsandbytes, easyocr, opencv-python, pillow, matplotlib, pyyaml, datasets (nb8b only)

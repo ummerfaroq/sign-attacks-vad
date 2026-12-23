@@ -1,0 +1,26 @@
+{
+  "title": "sign-attacks-vad: code for \"Physical Sign Attacks on Vision-Language Video Anomaly Detection: Attribution and Text-Blind Grounded Defences\"",
+  "upload_type": "software",
+  "description": "Code, Kaggle notebooks and result files for the paper \"Physical Sign Attacks on Vision-Language Video Anomaly Detection: Attribution and Text-Blind Grounded Defences\". An attacker who can only place a sign in a surveillance camera's view floods a hybrid (visual memory + VLM caption + LLM) video anomaly detector with false alarms. The repository contains the detector, the sign renderer and attacks, the attribution protocol, the text-blind grounded defences (D1 caption sanitising, D2 memory-grounded veto, D3 persistence suppression), the statistics, and the notebooks that reproduce every number in the paper.",
+  "creators": [
+    {
+      "name": "Farooq, Ummer",
+      "affiliation": "University of Science and Technology of China",
+      "orcid": "0009-0002-9670-862X"
+    },
+    {
+      "name": "Chen, Huanhuan",
+      "affiliation": "University of Science and Technology of China"
+    }
+  ],
+  "keywords": [
+    "video anomaly detection",
+    "surveillance security",
+    "vision-language models",
+    "prompt injection",
+    "physical adversarial attacks",
+    "denial-of-service"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
