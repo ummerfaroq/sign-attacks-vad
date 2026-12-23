@@ -9,9 +9,7 @@ authors:
     given-names: Ummer
     affiliation: University of Science and Technology of China
     orcid: "https://orcid.org/0009-0002-9670-862X"
-  - family-names: Chen
-    given-names: Huanhuan
-    affiliation: University of Science and Technology of China
+doi: 10.5281/zenodo.25578178
 keywords:
   - video anomaly detection
   - vision-language models

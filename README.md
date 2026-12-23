@@ -1,9 +1,11 @@
 # sign-attacks-vad
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25578178.svg)](https://doi.org/10.5281/zenodo.25578178)
+
 Code, notebooks and result files for the paper
 
 > **Physical Sign Attacks on Vision–Language Video Anomaly Detection: Attribution and Text-Blind Grounded Defences**
-> Ummer Farooq and Huanhuan Chen, University of Science and Technology of China.
+> Ummer Farooq, University of Science and Technology of China.
 
 Hybrid video anomaly detectors combine a visual normality memory with a vision–language branch: a VLM captions each frame and an LLM scores the caption against rules of allowed behaviour. Any text the camera sees therefore becomes input to an LLM. This repository contains the target detector, the sign renderer and attacks, the attribution protocol, the text-blind grounded defences and the statistics. It also contains the Kaggle notebooks that produce every number, table and figure in the paper.
 
@@ -65,7 +67,7 @@ The LLM's rating is read only from the `Score:` field of its reply. An earlier v
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper once it is published.
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25578178. See `CITATION.cff`, and please cite the paper once it is published.
 
 ## Licence
 
