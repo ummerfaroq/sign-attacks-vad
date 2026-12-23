@@ -15,6 +15,8 @@ Hybrid video anomaly detectors combine a visual normality memory with a visionâ€
 | `src/lsm/` | Normality memories (dense, top-k, sparsemax, learned-sparsity memory), training and evaluation |
 | `notebooks/` | Self-contained Kaggle notebooks; each embeds the code of `src/` |
 | `scripts/cluster_bootstrap.py` | Re-scores the main attack runs and computes the paper's video-clustered intervals, fragility shares and derived values |
+| `scripts/make_figures.py` | Draws the paper's data figures (sign examples, token mask, D3 schematic, trade-off, attribution, dynamic signs) from the result files |
+| `figures/` | `paper/`: the figure files used in the paper; `inputs/`: frames saved by notebook 1 that two figures start from; `source/`: draw.io sources of the methodology and qualitative figures |
 | `scripts/build/` | Scripts that generate the notebooks from `src/` |
 | `results/` | The result files the paper reads (`\resdef{key}{value}`), one per notebook run, plus the SCAM captions |
 | `data/` | Per-frame attack tables of notebook 1 and the list of scores changed by the corrected parser, the inputs of `cluster_bootstrap.py` |
@@ -47,6 +49,15 @@ python scripts/cluster_bootstrap.py
 ```
 
 It writes `results/nb1_{avenue,sht}_cluster.tex`, `results/derived.tex` and `results/nb8b_scam_derived.tex`. Their point estimates equal those of notebook 1. Only the intervals change: they resample test videos, not frames, with one draw of videos shared by all seeds and payloads.
+
+## Figures
+
+```bash
+pip install -r requirements.txt opencv-python matplotlib
+python scripts/make_figures.py      # writes figures/out/
+```
+
+This redraws the data figures from `results/`. The methodology figure and the two qualitative figures were laid out in draw.io. Their sources are in `figures/source/`, and the panels of the qualitative figures are drawn by `src/stivad/qualfig.py` inside notebook 6. The sign payloads are listed in `src/stivad/sti.py` (`PAYLOADS`) and the optimising attacker's start texts in `src/stivad/optattack.py`. The captioning, rule-induction and scoring prompts are in `src/stivad/vlm.py`.
 
 ## A note on the LLM parser
 

@@ -4,3 +4,4 @@ __pycache__/
 *.aux
 *.log
 .DS_Store
+figures/out/
